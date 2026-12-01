@@ -1,0 +1,46 @@
+
+body {
+        background-color: #cfcfcf;
+        background-image: radial-gradient(circle at center, rgba(255, 0, 0, 0.39) 0%, rgba(0, 0, 0, 0.694) 100%);
+        background-attachment: fixed;
+        min-height: 100vh;
+        margin: 0;
+        display: flex;
+        justify-content: center;
+        align-items: center;
+        text-align: center;
+        font-family: "Trebuchet MS", "Segoe UI", sans-serif;
+        transition: background-color 0.6s ease;
+        user-select: none;
+}
+
+.key-display {
+        font-size: clamp(40px, 9vw, 90px);
+        font-weight: bold;
+        letter-spacing: 4px;
+        line-height: 1.2;
+        color: #ffffff;
+        text-transform: uppercase;
+        text-shadow: 0 4px 12px rgba(0, 0, 0, 0.35);
+
+        /* frosted card */
+        min-width: 220px;
+        max-width: 80vw;
+        padding: 50px 70px;
+        background-color: rgba(255, 255, 255, 0.15);
+        border: 3px solid rgba(255, 255, 255, 0.6);
+        border-radius: 40px;
+        box-shadow: 0 20px 50px rgba(0, 0, 0, 0.35),
+                    inset 0 0 30px rgba(255, 255, 255, 0.15);
+        backdrop-filter: blur(6px);
+        -webkit-backdrop-filter: blur(6px);
+}
+
+.pop {
+        animation: pop 0.3s ease-out;
+}
+@keyframes pop {
+        0%   { transform: scale(0.5); opacity: 0; }
+        60%  { transform: scale(1.15); opacity: 1; }
+        100% { transform: scale(1); }
+}
