@@ -1,7 +1,7 @@
 
 body {
         background-color: #cfcfcf;
-        background-image: radial-gradient(circle at center, rgba(255, 0, 0, 0.39) 0%, rgba(0, 0, 0, 0.694) 100%);
+        background-image: radial-gradient(circle at center, rgba(255, 255, 255, 0) 0%, rgba(0, 0, 0, 0.514) 100%);
         background-attachment: fixed;
         min-height: 100vh;
         margin: 0;
