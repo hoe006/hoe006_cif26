@@ -41,6 +41,10 @@
 <div class="entry">
       <a href="projects/project7/index.html">Instrument entry</a>
     </div>
+
+    <div class="entry">
+      <a href="projects/stillpoint/index.html">Stillpoint</a>
+    </div>
   
   </div>
     <br>
@@ -50,6 +54,13 @@
   </div>
 
 </div>
+
+<script>
+
+  document.querySelectorAll(".entry").forEach(function (card) {
+    card.style.transform = "rotate(" + (Math.random() * 4 - 2) + "deg)";
+  });
+</script>
 
 </body>
 </html>

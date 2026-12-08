@@ -88,3 +88,7 @@ h1, h2 {
   transform: translate(6px, 6px);
   box-shadow: 0 0 0 var(--dark-red);
 }
+
+/* tilt the cards a little, like sticky notes */
+.entry:nth-child(odd) { transform: rotate(-1.5deg); }
+.entry:nth-child(even) { transform: rotate(1.5deg); }

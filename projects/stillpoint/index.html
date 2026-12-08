@@ -1,0 +1,84 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Stillpoint</title>
+<link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+
+<div class="room"><i></i><i></i><i></i></div>
+
+<div class="wrap">
+  <header>
+    <h1 id="logo" title="Tap to change the room color">Stillpoint</h1>
+    <small><span id="clock"></span></small>
+  </header>
+
+  <section id="breathe">
+    <h2 id="word" aria-live="polite">Just breathe</h2>
+    <p class="sub" id="sub"></p>
+
+    <div class="stage">
+      <svg viewBox="0 0 320 320" width="100%">
+        <circle cx="160" cy="160" r="154" fill="none" stroke="var(--edge)" stroke-width="3"/>
+        <circle class="dots" cx="160" cy="160" r="140" fill="none" stroke="var(--edge)" stroke-width="3" stroke-linecap="round" pathLength="60" stroke-dasharray="0.1 0.9"/>
+        <circle id="ring" cx="160" cy="160" r="154" fill="none" stroke="var(--ink)" stroke-width="4" stroke-linecap="round" stroke-dasharray="967.6" transform="rotate(-90 160 160)"/>
+      </svg>
+      <div class="orb" id="orb" title="Tap to begin"></div>
+    </div>
+
+    <p class="sub" id="left"></p>
+    <button class="go" id="go">Begin</button>
+
+    <div class="options">
+      <select class="glass" id="pattern">
+        <option value="calm">Calm 5-5</option>
+        <option value="box">Box 4-4-4-4</option>
+        <option value="slow">Slow 4-7-8</option>
+        <option value="reset">Reset 4-6</option>
+      </select>
+      <select class="glass" id="minutes">
+        <option value="1">1 min</option>
+        <option value="3">3 min</option>
+        <option value="5">5 min</option>
+        <option value="10">10 min</option>
+      </select>
+      <select class="glass" id="song">
+        <option value="">Silence</option>
+        <option value="music/sideways.mp3">Sideways</option>
+        <option value="music/sylvan_echoes.mp3">Sylvan Echoes</option>
+        <option value="music/orangehues.mp3">Orange Hues</option>
+        <option value="music/rumination.mp3">Rumination</option>
+        <option value="music/last_breath_in_the_forest.mp3">Last Breath in the Forest</option>
+        <option value="music/green_to_blue.mp3">Green to Blue</option>
+        <option value="music/out_getting_ribs.mp3">Out Getting Ribs</option>
+        <option value="music/the_bug_collector.mp3">The Bug Collector</option>
+
+      </select>
+    </div>
+  </section>
+
+  <section id="checkin" class="panel glass" hidden>
+    <h2>How tense do you feel?</h2>
+    <div class="scale">
+      <button class="glass" onclick="checkIn('calm')"><b>1</b>Calm</button>
+      <button class="glass" onclick="checkIn('calm')"><b>2</b>Okay</button>
+      <button class="glass" onclick="checkIn('box')"><b>3</b>Tense</button>
+      <button class="glass" onclick="checkIn('reset')"><b>4</b>Stressed</button>
+      <button class="glass" onclick="checkIn('reset')"><b>5</b>Max</button>
+    </div>
+    <p id="advice">Pick a level and I will choose a breathing pattern for you.</p>
+  </section>
+</div>
+
+<nav class="tabs glass">
+  <button class="on" onclick="showTab(0)">Breathe</button>
+  <button onclick="showTab(1)">Check in</button>
+</nav>
+
+<script src="script.js"></script>
+</body>
+</html>
