@@ -8,11 +8,10 @@
 body { margin: 0; background: var(--wall); color: var(--ink); font: 1rem/1.5 system-ui, sans-serif; }
 button, select { font: inherit; color: inherit; cursor: pointer; }
 button:hover, .orb:hover { filter: brightness(1.2); }
-:disabled { opacity: .4; }
 section { animation: fade .6s; }
 .glass { background: var(--glass); border: 1px solid var(--edge); backdrop-filter: blur(10px); }
 
-.room, .stage { filter: hue-rotate(var(--hue, 0deg)); transition: filter 1s; }
+.room, .stage { filter: hue-rotate(var(--hue, 0deg)); transition: filter 0.5s; }
 
 /* wall */
 .room { position: fixed; inset: 0; overflow: hidden; pointer-events: none;
@@ -20,14 +19,6 @@ section { animation: fade .6s; }
     linear-gradient(to top, rgba(0, 0, 0, .35) 15vh, transparent 15vh),
     repeating-linear-gradient(90deg, rgba(255, 255, 255, .03) 0 2px, transparent 2px 34px), var(--wall); }
 
-/*light beams*/
-.room i { position: absolute; top: -1vh; width: 16vw; height: 5vh; opacity: .6; border-radius: 4px;
-  background: #dccd6c; box-shadow: 0 0 80px 30px var(--glow); animation: hum 7s ease-in-out infinite alternate; }
-.room i::after { content: ""; position: absolute; top: 100%; left: -25%; right: -25%; height: 55vh; opacity: .25;
-  background: linear-gradient(var(--glow), transparent); clip-path: polygon(25% 0, 75% 0, 100% 100%, 0 100%); }
-.room i:first-child { left: 50%; width: min(60vw, 440px); height: 8vh; opacity: 1; transform: translateX(-50%); }
-.room i:nth-child(2) { left: 5vw; }
-.room i:last-child { right: 5vw; }
 
 .wrap { position: relative; max-width: 440px; margin: 0 auto; padding: 11vh 20px 110px; text-align: center; }
 header { display: flex; justify-content: space-between; align-items: baseline; }
@@ -64,8 +55,4 @@ select { flex: 1; min-width: 0; min-height: 42px; padding: 0 6px; border-radius:
 
 
 @keyframes fade { from { opacity: 0; } }
-@keyframes hum { to { filter: brightness(1.15); } }
-@keyframes roll { from { top: -12vh; } to { top: 100vh; } }
-@keyframes float { to { transform: translate(-4vw, -6vh); } }
-@keyframes spin { to { transform: rotate(360deg); } }
 @media (prefers-reduced-motion: reduce) { *, ::before, ::after { animation: none !important; transition-duration: .01s !important; } }
